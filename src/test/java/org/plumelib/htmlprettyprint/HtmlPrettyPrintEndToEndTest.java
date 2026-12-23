@@ -191,6 +191,7 @@ public final class HtmlPrettyPrintEndToEndTest {
    * @return the command-line arguments for the test case
    * @throws IOException if a file cannot be read
    */
+  @SuppressWarnings("MixedMutabilityReturnType") // no caller modifies the result
   private static List<String> arguments(Path caseDir, Path workingDir) throws IOException {
     Path argsFile = caseDir.resolve("args.txt");
     if (Files.isRegularFile(argsFile)) {
